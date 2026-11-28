@@ -2,14 +2,14 @@
 <html lang="en">
 
 <head>
-	<title>Aftab Mallick | Agentic AI Engineer</title>
+	<title>Aftab Mallick | Agentic AI & Systems Engineer</title>
 	<meta charset="utf-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 	<meta name="description"
-		content="Aftab Mallick is an Agentic AI Engineer and Lead Developer of TCS’s enterprise AI platform. Specialist in multi-agent systems, MCP, and high-throughput architectures." />
+		content="Aftab Mallick is an Agentic AI Engineer and Lead Developer of TCS’s enterprise AI platform (120,000+ users). Specialist in multi-agent orchestration, MCP, sovereign RAG, and high-throughput architectures." />
 	<link rel="icon" href="favicon/favicon.ico" type="image/x-icon">
 	<link rel="shortcut icon" href="favicon/favicon.ico" type="image/x-icon">
-	<meta name="keywords" content="Aftab Mallick, Agentic AI Engineer, Multi-Agent Systems, LangGraph, TCS">
+	<meta name="keywords" content="Aftab Mallick, Agentic AI Engineer, Multi-Agent Systems, LangGraph, TitanRAG, RoleSync, Horus, TCS, LLMOps, MCP">
 	<meta name="author" content="Aftab Mallick">
 
 
@@ -115,7 +115,126 @@
 		}
 
 		.zoom-effect:hover {
-			transform: scale(1.1);
+			transform: scale(1.05);
+		}
+
+		/* Project Cards & Filters */
+		.project-filters {
+			display: flex;
+			flex-wrap: wrap;
+			justify-content: center;
+			gap: 12px;
+			margin-bottom: 3.5rem;
+		}
+
+		.btn-filter {
+			background: rgba(255, 255, 255, 0.05);
+			color: #e0e0e0;
+			border: 1px solid rgba(255, 255, 255, 0.15);
+			padding: 9px 22px;
+			border-radius: 30px;
+			font-size: 13.5px;
+			font-weight: 500;
+			letter-spacing: 0.5px;
+			transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+			cursor: pointer;
+		}
+
+		.btn-filter:hover {
+			background: rgba(255, 189, 57, 0.15);
+			color: #ffbd39;
+			border-color: #ffbd39;
+		}
+
+		.btn-filter.active {
+			background: #ffbd39;
+			color: #000;
+			border-color: #ffbd39;
+			box-shadow: 0 4px 18px rgba(255, 189, 57, 0.35);
+			font-weight: 600;
+		}
+
+		.blog-entry {
+			background: rgba(255, 255, 255, 0.03);
+			border: 1px solid rgba(255, 255, 255, 0.08);
+			border-radius: 12px;
+			overflow: hidden;
+			transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+			display: flex;
+			flex-direction: column;
+			width: 100%;
+			margin-bottom: 35px;
+		}
+
+		.blog-entry:hover {
+			border-color: rgba(255, 189, 57, 0.4);
+			box-shadow: 0 12px 30px rgba(0, 0, 0, 0.5);
+			transform: translateY(-4px);
+		}
+
+		.blog-entry .block-20 {
+			height: 220px;
+			position: relative;
+			border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+		}
+
+		.blog-entry .text {
+			padding: 24px 22px;
+			display: flex;
+			flex-direction: column;
+			flex-grow: 1;
+		}
+
+		.blog-entry .heading a {
+			color: #ffffff;
+			transition: color 0.2s ease;
+		}
+
+		.blog-entry .heading a:hover {
+			color: #ffbd39;
+		}
+
+		.tech-tag-badge {
+			display: inline-block;
+			background: rgba(255, 189, 57, 0.1);
+			color: #ffbd39;
+			border: 1px solid rgba(255, 189, 57, 0.25);
+			border-radius: 4px;
+			padding: 2px 8px;
+			font-size: 11.5px;
+			margin: 2px 3px 2px 0;
+			font-weight: 500;
+		}
+
+		.project-item {
+			transition: all 0.4s ease;
+		}
+
+		.badge-featured {
+			position: absolute;
+			top: 14px;
+			right: 14px;
+			background: #ffbd39;
+			color: #000;
+			font-size: 11px;
+			font-weight: 700;
+			letter-spacing: 0.5px;
+			text-transform: uppercase;
+			padding: 4px 10px;
+			border-radius: 4px;
+			z-index: 2;
+			box-shadow: 0 2px 8px rgba(0,0,0,0.5);
+		}
+
+		.exp-award {
+			background: rgba(255, 189, 57, 0.08);
+			border-left: 3px solid #ffbd39;
+			padding: 10px 14px;
+			border-radius: 0 6px 6px 0;
+			margin: 12px 0 18px 0;
+			color: #ffbd39;
+			font-size: 13.5px;
+			font-weight: 500;
 		}
 	</style>
 
@@ -172,8 +291,9 @@
 									// Create an array of typing text
 									const typingTexts = [
 										'Agentic AI Engineer  ',
-										'Lead Developer  ',
-										'Multi-Agent Specialist  '
+										'Multi-Agent Systems Architect  ',
+										'Enterprise Platform Lead  ',
+										'LLMOps & Sovereign RAG Specialist  '
 									];
 
 									// Create a function to display the typing animation for a given text
@@ -251,41 +371,41 @@
 								</div>
 
 								<div class="skill-mf">
-									<p class="title-s">Skills</p>
-									<span>PYTHON</span> <span class="pull-right">95%</span>
+									<p class="title-s">Core Competencies</p>
+									<span>PYTHON &amp; ASYNC SYSTEMS</span> <span class="pull-right">96%</span>
+									<div class="progress">
+										<div class="progress-bar" role="progressbar" style="width: 96%"
+											aria-valuenow="96" aria-valuemin="0" aria-valuemax="100"></div>
+									</div>
+
+									<span>LANGGRAPH &amp; MULTI-AGENT ORCHESTRATION</span> <span class="pull-right">95%</span>
 									<div class="progress">
 										<div class="progress-bar" role="progressbar" style="width: 95%"
 											aria-valuenow="95" aria-valuemin="0" aria-valuemax="100"></div>
 									</div>
 
-									<span>LANGGRAPH</span> <span class="pull-right">95%</span>
+									<span>FASTAPI &amp; DISTRIBUTED ARCHITECTURE</span> <span class="pull-right">92%</span>
 									<div class="progress">
-										<div class="progress-bar" role="progressbar" style="width: 95%"
-											aria-valuenow="95" aria-valuemin="0" aria-valuemax="100"></div>
+										<div class="progress-bar" role="progressbar" style="width: 92%"
+											aria-valuenow="92" aria-valuemin="0" aria-valuemax="100"></div>
 									</div>
 
-									<span>FASTAPI</span> <span class="pull-right">90%</span>
+									<span>SOVEREIGN RAG &amp; VECTOR DBS (QDRANT / RLS)</span> <span class="pull-right">92%</span>
+									<div class="progress">
+										<div class="progress-bar" role="progressbar" style="width: 92%"
+											aria-valuenow="92" aria-valuemin="0" aria-valuemax="100"></div>
+									</div>
+
+									<span>LLMOPS &amp; DISTRIBUTED TRACING (LANGFUSE / HORUS)</span> <span class="pull-right">90%</span>
 									<div class="progress">
 										<div class="progress-bar" role="progressbar" style="width: 90%"
 											aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
 									</div>
 
-									<span>MULTI-AGENT SYSTEMS</span> <span class="pull-right">90%</span>
+									<span>EVENT STREAMING &amp; CLOUD (KAFKA / AZURE BUS / DOCKER)</span> <span class="pull-right">88%</span>
 									<div class="progress">
-										<div class="progress-bar" role="progressbar" style="width: 90%"
-											aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
-									</div>
-
-									<span>KAFKA</span> <span class="pull-right">85%</span>
-									<div class="progress">
-										<div class="progress-bar" role="progressbar" style="width: 85%"
-											aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
-									</div>
-
-									<span>DOCKER</span> <span class="pull-right">85%</span>
-									<div class="progress">
-										<div class="progress-bar" role="progressbar" style="width: 85%"
-											aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
+										<div class="progress-bar" role="progressbar" style="width: 88%"
+											aria-valuenow="88" aria-valuemin="0" aria-valuemax="100"></div>
 									</div>
 								</div>
 							</div>
@@ -300,21 +420,18 @@
 								<h2 class="mb-4">About Me</h2>
 
 								<p>Agentic AI Engineer and Lead Developer of TCS’s enterprise AI platform for 1,20,000+
-									users. Specialist in multi-agent systems, MCP, and high-throughput architectures.
+									users. Specialist in multi-agent orchestration, Model Context Protocol (MCP), distributed observability,
+									and high-throughput architectures. Recipient of TCS Special Initiative and AI Idea Igniter awards.
 								</p>
 								<ul class="about-info mt-4 px-md-0 px-2">
-									<li class="d-flex"><span>Profile:</span> <span>Agentic AI</span></li>
-									<li class="d-flex"><span>Domain:</span> <span>Multi-Agent Systems &amp; AI
-											Governance</span></li>
-									<li class="d-flex"><span>Education:</span> <span>Bachelor of Technology in Computer
-											Science</span></li>
-									<li class="d-flex"><span>Language:</span> <span>English, Bengali, Hindi</span></li>
-									<li class="d-flex"><span>Core Stack:</span> <span>Python, FastAPI, LangGraph, Agno,
-											LiteLLM, MCP, Langfuse, Kafka</span></li>
-									<li class="d-flex"><span>AI &amp; Data:</span> <span>Multi-Agent Systems, RAG,
-											Vector DBs (ChromaDB), Azure AI, Transformers</span></li>
-									<li class="d-flex"><span>Infrastructure:</span> <span>Docker, Azure Service Bus,
-											AWS, CI/CD, Event-driven Architecture</span></li>
+									<li class="d-flex"><span>Profile:</span> <span>Agentic AI &amp; Systems Engineering</span></li>
+									<li class="d-flex"><span>Domain:</span> <span>Multi-Agent Systems, Sovereign RAG &amp; AI Governance</span></li>
+									<li class="d-flex"><span>Education:</span> <span>Bachelor of Technology in Computer Science (GPA: 8.96)</span></li>
+									<li class="d-flex"><span>Location:</span> <span>Bengaluru, India</span></li>
+									<li class="d-flex"><span>Languages:</span> <span>English, Bengali, Hindi</span></li>
+									<li class="d-flex"><span>Core Stack:</span> <span>Python, FastAPI, LangGraph, Agno, LiteLLM, MCP, Langfuse, Kafka, ClickHouse</span></li>
+									<li class="d-flex"><span>AI &amp; Data:</span> <span>Multi-Agent DAGs, Multimodal RAG, Qdrant HNSW, PostgreSQL RLS, ChromaDB, ONNX Runtime</span></li>
+									<li class="d-flex"><span>Infrastructure:</span> <span>Docker, Kubernetes/Helm, Celery, Redis, Azure Service Bus, AWS, CI/CD</span></li>
 								</ul>
 							</div>
 						</div>
@@ -323,8 +440,8 @@
 						<div class="counter-wrap ftco-animate d-flex mt-md-3">
 							<div class="text">
 								<p class="mb-4">
-									<span class="number" data-number="10">0</span> <span>+</span>
-									<span>&nbsp; Projects completed</span>
+									<span class="number" data-number="15">0</span> <span>+</span>
+									<span>&nbsp; AI &amp; Agentic Projects</span>
 								</p>
 								<p><a href="https://www.linkedin.com/in/aftab-mallick/" target="_blank"
 										class="btn btn-primary py-3 px-3">LinkedIn</a></p>
@@ -345,7 +462,7 @@
 				<div class="col-md-10 heading-section text-center ftco-animate">
 					<h1 class="big big-2">Resume</h1>
 					<h2 class="mb-4">Resume</h2>
-					<p>AI/ML Engineer: Leveraging Data Science & Machine Learning to Drive Innovation and Impact</p>
+					<p>Agentic AI &amp; Systems Engineer: Architecting Enterprise Multi-Agent Platforms, Sovereign RAG &amp; Observable AI Infrastructure</p>
 				</div>
 			</div>
 
@@ -356,11 +473,14 @@
 			<br>
 
 			<div class="row">
-				<div class="col-md-6">
+				<div class="col-md-12">
 					<div class="resume-wrap ftco-animate exp">
 						<span class="date">March 2025 - Present</span>
 						<h2>AI Platform / Agentic AI Engineer</h2>
 						<span class="position">Tata Consultancy Services (TCS)</span>
+						<div class="exp-award">
+							🏆 <strong>Honors &amp; Recognition:</strong> Awarded both the <strong>TCS Special Initiative Award</strong> and <strong>AI Idea Igniter Award</strong> for enterprise AI platform excellence.
+						</div>
 						<ul class="mt-4">
 							<li>Led development of an enterprise Agentic AI platform (TCS Manufacturing AI Axis) for
 								1,20,000+ users, designing a provider-agnostic abstraction layer to facilitate seamless
@@ -427,64 +547,267 @@
 
 	<section class="ftco-section" id="project-section">
 		<div class="container">
-			<div class="row justify-content-center mb-5 pb-5">
-				<div class="col-md-7 heading-section text-center ftco-animate">
+			<div class="row justify-content-center mb-4 pb-3">
+				<div class="col-md-8 heading-section text-center ftco-animate">
 					<h1 class="big big-2">Projects</h1>
-					<h2 class="mb-4">Projects</h2>
-					<p>Below are the sample Artificial Intelligence &amp; Machine Learning projects on Python, FastAPI,
-						LangGraph, Agno, LiteLLM, MCP, Langfuse, Kafka</p>
+					<h2 class="mb-4">Featured AI Projects</h2>
+					<p>Production AI systems, autonomous agent copilots, sovereign multimodal RAG, and observable LLM platforms built on modern engineering stacks.</p>
 				</div>
 			</div>
+
+			<!-- Category Filters -->
+			<div class="row justify-content-center">
+				<div class="col-md-11 text-center">
+					<div class="project-filters">
+						<button type="button" class="btn-filter active" data-filter="all">All Projects</button>
+						<button type="button" class="btn-filter" data-filter="agentic">Agentic Systems &amp; Copilots</button>
+						<button type="button" class="btn-filter" data-filter="infra">AI Infrastructure &amp; LLMOps</button>
+						<button type="button" class="btn-filter" data-filter="mlops">MLOps &amp; Deep Learning</button>
+					</div>
+				</div>
+			</div>
+
 			<div class="row d-flex justify-content-center">
-				<div class="col-md-6 d-flex ftco-animate">
-					<div class="blog-entry justify-content-end">
-						<a href="https://github.com/Aftabmallick" class="block-20 zoom-effect"
-							style="background-image: url('images/travel_planner.png');">
+
+				<!-- Project 1: RoleSync -->
+				<div class="col-md-6 d-flex ftco-animate project-item" data-category="agentic">
+					<div class="blog-entry justify-content-between">
+						<a href="https://github.com/Aftabmallick/RoleSync" target="_blank" class="block-20 zoom-effect"
+							style="background-image: url('images/rolesync.png');">
+							<span class="badge-featured">Featured Project</span>
 						</a>
-						<div class="text mt-3 float-right d-block">
-							<h3 class="heading"><a href="https://github.com/Aftabmallick">Travel Planner Agentic
-									Platform</a></h3>
-							<p><strong>Tech Stack:</strong> LangGraph, FastAPI, Serper, MongoDB, Multi-agent
-								Orchestration</p>
+						<div class="text">
+							<h3 class="heading"><a href="https://github.com/Aftabmallick/RoleSync" target="_blank">RoleSync — Autonomous AI Job Application Copilot</a></h3>
+							<div class="mb-3">
+								<span class="tech-tag-badge">FastAPI</span>
+								<span class="tech-tag-badge">React 18</span>
+								<span class="tech-tag-badge">Chrome MV3</span>
+								<span class="tech-tag-badge">ONNX Runtime</span>
+								<span class="tech-tag-badge">Rust/Typst</span>
+								<span class="tech-tag-badge">PostgreSQL RLS</span>
+							</div>
 							<ul>
-								<li>Built a stateful multi-agent system using DAG-based orchestration to coordinate
-									Research and Planner agents with shared memory, state persistence, and parallelized
-									sub-task execution.</li>
-								<li>Integrated Human-in-the-Loop (HITL) checkpoints for user validation before
-									high-compute generation to optimize token usage, minimize hallucinations, and
-									improve plan accuracy.</li>
-								<li>Developed a ReAct-based tool suite with web-grounding and weather-aware planning
-									enabling context-rich, real-time itinerary generation.</li>
+								<li>Dual-Engine architecture: Human-in-the-Loop Copilot mode via Chrome Sidepanel &amp; supervised autonomous Autopilot mode for Workday, Greenhouse, and Lever portals.</li>
+								<li>Zero-hallucination mathematical guarantee via a 4-layer validation pipeline using quantized ONNX NLI entailment and canonical skill graph normalization.</li>
+								<li>Isomorphic DOM dispatch engine intercepting prototype setters with Bezier pointer movements to bypass React/Angular state shadowing.</li>
+								<li>Sub-250ms native Rust Typst compiler with iterative budgeting for strict single-page ATS-compliant vector PDF generation.</li>
 							</ul>
-							<p><a href="https://github.com/Aftabmallick" target="_blank"
-									class="btn btn-primary py-2 px-3">View on GitHub</a></p>
+							<div class="mt-auto pt-3">
+								<a href="https://github.com/Aftabmallick/RoleSync" target="_blank"
+									class="btn btn-primary py-2 px-3">View on GitHub</a>
+							</div>
 						</div>
 					</div>
 				</div>
 
-				<div class="col-md-6 d-flex ftco-animate">
-					<div class="blog-entry justify-content-end">
-						<a href="https://github.com/Aftabmallick" class="block-20 zoom-effect"
-							style="background-image: url('images/lifestyle_agent.png');">
+				<!-- Project 2: TitanRAG Enterprise -->
+				<div class="col-md-6 d-flex ftco-animate project-item" data-category="infra">
+					<div class="blog-entry justify-content-between">
+						<a href="https://github.com/Aftabmallick/titanrag" target="_blank" class="block-20 zoom-effect"
+							style="background-image: url('images/titanrag.png');">
+							<span class="badge-featured">Open Source Engine</span>
 						</a>
-						<div class="text mt-3 float-right d-block">
-							<h3 class="heading"><a href="https://github.com/Aftabmallick">Adaptive Lifestyle
-									Optimization Agent</a></h3>
-							<p><strong>Tech Stack:</strong> Agentic Reasoning, Multi-agent, LangGraph, MCP, Chroma</p>
+						<div class="text">
+							<h3 class="heading"><a href="https://github.com/Aftabmallick/titanrag" target="_blank">TitanRAG Enterprise — Sovereign Multimodal RAG &amp; LLMOps</a></h3>
+							<div class="mb-3">
+								<span class="tech-tag-badge">Python</span>
+								<span class="tech-tag-badge">FastAPI</span>
+								<span class="tech-tag-badge">Next.js 14</span>
+								<span class="tech-tag-badge">Qdrant HNSW</span>
+								<span class="tech-tag-badge">PostgreSQL RLS</span>
+								<span class="tech-tag-badge">Celery</span>
+								<span class="tech-tag-badge">Langfuse</span>
+								<span class="tech-tag-badge">LiteLLM</span>
+							</div>
 							<ul>
-								<li>Designed a multi-agent lifestyle optimization system using LangGraph, architecting a
-									state-aware cyclic graph to orchestrate Planner, Feedback, Adjuster, Memory, and NLU
-									agents.</li>
-								<li>Implemented a hybrid memory architecture (MongoDB + ChromaDB semantic embeddings)
-									enabling long-term behavioral reasoning.</li>
-								<li>Built real-world reasoning loops (plan → observe → analyze → replan) with dynamic
-									tool usage via MCP.</li>
+								<li>Sovereign, high-throughput multimodal RAG engine engineered for enterprise multi-tenancy and high-concurrency document ingestion.</li>
+								<li>Transactional Outbox pattern guaranteeing ACID consistency between PostgreSQL and Qdrant HNSW vector projections.</li>
+								<li>Dual LLMOps telemetry integration with native Langfuse tracing and Arize Phoenix OpenTelemetry (OTLP) distributed tracing.</li>
+								<li>FinOps token &amp; cost quota governance, multi-layer semantic caching, and streaming ClamAV anti-malware defense.</li>
 							</ul>
-							<p><a href="https://github.com/Aftabmallick" target="_blank"
-									class="btn btn-primary py-2 px-3">View on GitHub</a></p>
+							<div class="mt-auto pt-3">
+								<a href="https://github.com/Aftabmallick/titanrag" target="_blank"
+									class="btn btn-primary py-2 px-3">View on GitHub</a>
+							</div>
 						</div>
 					</div>
 				</div>
+
+				<!-- Project 3: Horus -->
+				<div class="col-md-6 d-flex ftco-animate project-item" data-category="infra">
+					<div class="blog-entry justify-content-between">
+						<a href="https://github.com/Aftabmallick/horus" target="_blank" class="block-20 zoom-effect"
+							style="background-image: url('images/horus.png');">
+						</a>
+						<div class="text">
+							<h3 class="heading"><a href="https://github.com/Aftabmallick/horus" target="_blank">Horus — Distributed Tracing &amp; Observability for AI Agents</a></h3>
+							<div class="mb-3">
+								<span class="tech-tag-badge">Python SDK</span>
+								<span class="tech-tag-badge">Kafka</span>
+								<span class="tech-tag-badge">ClickHouse</span>
+								<span class="tech-tag-badge">OpenTelemetry</span>
+								<span class="tech-tag-badge">PostgreSQL</span>
+								<span class="tech-tag-badge">Redis</span>
+							</div>
+							<ul>
+								<li>Telemetry and distributed tracing ecosystem purpose-built for autonomous AI agents, multi-agent swarms, and RAG pipelines.</li>
+								<li>Developed <code>Agent Tracer Plus</code>, a zero-code auto-instrumentation Python SDK for OpenAI, Anthropic, HTTP calls, and MCP tools.</li>
+								<li>Hyper-scale telemetry ingestion platform backend powered by Kafka distributed event bus, ClickHouse columnar OLAP storage, and Redis.</li>
+								<li>Interactive trace visualization with agent conversation span trees, latency waterfall analysis, and bottleneck detection.</li>
+							</ul>
+							<div class="mt-auto pt-3">
+								<a href="https://github.com/Aftabmallick/horus" target="_blank"
+									class="btn btn-primary py-2 px-3">View on GitHub</a>
+							</div>
+						</div>
+					</div>
+				</div>
+
+				<!-- Project 4: Payment Collection AI Agent -->
+				<div class="col-md-6 d-flex ftco-animate project-item" data-category="agentic">
+					<div class="blog-entry justify-content-between">
+						<a href="https://github.com/Aftabmallick/Payment-Collection-AI-Agent" target="_blank" class="block-20 zoom-effect"
+							style="background-image: url('images/payment_agent.png');">
+						</a>
+						<div class="text">
+							<h3 class="heading"><a href="https://github.com/Aftabmallick/Payment-Collection-AI-Agent" target="_blank">Payment Collection AI Agent — Financial State Machine</a></h3>
+							<div class="mb-3">
+								<span class="tech-tag-badge">LangGraph</span>
+								<span class="tech-tag-badge">LangChain</span>
+								<span class="tech-tag-badge">OpenAI GPT-4o</span>
+								<span class="tech-tag-badge">MongoDB</span>
+								<span class="tech-tag-badge">PCI-DSS Sanitization</span>
+							</div>
+							<ul>
+								<li>Enterprise-grade conversational AI agent executing end-to-end debt recovery, payment settlement, and structured arrangements.</li>
+								<li>Deterministic state machine architecture orchestrated via LangGraph with multi-factor identity verification (SSN / DOB).</li>
+								<li>PCI-DSS compliance engine with automated PII/PCI data masking, input sanitization, and tamper-evident audit trails.</li>
+								<li>Session lifecycle persistence backed by MongoDB checkpoints; validated against a 17-scenario automated test suite.</li>
+							</ul>
+							<div class="mt-auto pt-3">
+								<a href="https://github.com/Aftabmallick/Payment-Collection-AI-Agent" target="_blank"
+									class="btn btn-primary py-2 px-3">View on GitHub</a>
+							</div>
+						</div>
+					</div>
+				</div>
+
+				<!-- Project 5: Travel Planner Agentic Platform -->
+				<div class="col-md-6 d-flex ftco-animate project-item" data-category="agentic">
+					<div class="blog-entry justify-content-between">
+						<a href="https://github.com/Aftabmallick/ai-travel-planner" target="_blank" class="block-20 zoom-effect"
+							style="background-image: url('images/travel_planner.png');">
+						</a>
+						<div class="text">
+							<h3 class="heading"><a href="https://github.com/Aftabmallick/ai-travel-planner" target="_blank">AI Travel Planner — Multi-Agent Planning Platform</a></h3>
+							<div class="mb-3">
+								<span class="tech-tag-badge">LangGraph</span>
+								<span class="tech-tag-badge">FastAPI</span>
+								<span class="tech-tag-badge">Serper API</span>
+								<span class="tech-tag-badge">MongoDB</span>
+								<span class="tech-tag-badge">HITL Orchestration</span>
+							</div>
+							<ul>
+								<li>Stateful multi-agent system using DAG-based orchestration to coordinate Research and Planner agents with shared memory.</li>
+								<li>Human-in-the-Loop (HITL) checkpoints for user approval before high-compute generation to optimize token usage and accuracy.</li>
+								<li>ReAct-based tool suite with web-grounding and weather-aware planning enabling context-rich, real-time itinerary generation.</li>
+								<li>Recursive self-correction and validation loops to dynamically handle constraint changes and user preferences.</li>
+							</ul>
+							<div class="mt-auto pt-3">
+								<a href="https://github.com/Aftabmallick/ai-travel-planner" target="_blank"
+									class="btn btn-primary py-2 px-3">View on GitHub</a>
+							</div>
+						</div>
+					</div>
+				</div>
+
+				<!-- Project 6: Adaptive Lifestyle Optimization Agent -->
+				<div class="col-md-6 d-flex ftco-animate project-item" data-category="agentic">
+					<div class="blog-entry justify-content-between">
+						<a href="https://github.com/Aftabmallick" target="_blank" class="block-20 zoom-effect"
+							style="background-image: url('images/lifestyle_agent.png');">
+						</a>
+						<div class="text">
+							<h3 class="heading"><a href="https://github.com/Aftabmallick" target="_blank">Adaptive Lifestyle Optimization Agent — MCP Autonomous System</a></h3>
+							<div class="mb-3">
+								<span class="tech-tag-badge">Agentic Reasoning</span>
+								<span class="tech-tag-badge">LangGraph</span>
+								<span class="tech-tag-badge">MCP</span>
+								<span class="tech-tag-badge">ChromaDB</span>
+								<span class="tech-tag-badge">MongoDB</span>
+							</div>
+							<ul>
+								<li>Multi-agent lifestyle system using LangGraph cyclic graphs to orchestrate Planner, Feedback, Adjuster, Memory, and NLU agents.</li>
+								<li>Hybrid memory architecture (MongoDB + ChromaDB semantic embeddings) enabling long-term behavioral reasoning.</li>
+								<li>Real-world reasoning loops (plan → observe → analyze → replan) with dynamic tool usage via Model Context Protocol (MCP).</li>
+								<li>Autonomous schedule restructuring based on physiological metrics, dietary goals, and workout feedback.</li>
+							</ul>
+							<div class="mt-auto pt-3">
+								<a href="https://github.com/Aftabmallick" target="_blank"
+									class="btn btn-primary py-2 px-3">View on GitHub</a>
+							</div>
+						</div>
+					</div>
+				</div>
+
+				<!-- Project 7: Kidney Disease Classification Pipeline -->
+				<div class="col-md-6 d-flex ftco-animate project-item" data-category="mlops">
+					<div class="blog-entry justify-content-between">
+						<a href="https://github.com/Aftabmallick/End-to-End-Kidney-Disease-Classification-With-MLFLOW-and-DVC" target="_blank" class="block-20 zoom-effect"
+							style="background-image: url('images/kidney.jpeg');">
+						</a>
+						<div class="text">
+							<h3 class="heading"><a href="https://github.com/Aftabmallick/End-to-End-Kidney-Disease-Classification-With-MLFLOW-and-DVC" target="_blank">Kidney Disease CT Classification — MLflow &amp; DVC Pipeline</a></h3>
+							<div class="mb-3">
+								<span class="tech-tag-badge">TensorFlow / Keras</span>
+								<span class="tech-tag-badge">MLflow</span>
+								<span class="tech-tag-badge">DVC</span>
+								<span class="tech-tag-badge">Docker</span>
+								<span class="tech-tag-badge">AWS / Azure</span>
+							</div>
+							<ul>
+								<li>End-to-end computer vision pipeline for CT-scan kidney disease classification with VGG16 deep transfer learning.</li>
+								<li>Experiment tracking and model registry managed via MLflow with Data Version Control (DVC) pipeline orchestration.</li>
+								<li>Modularized software architecture with reproducible data pipelines, automated testing, and Docker containerization.</li>
+								<li>Production cloud deployment with automated CI/CD workflows for seamless model retraining and inference serving.</li>
+							</ul>
+							<div class="mt-auto pt-3">
+								<a href="https://github.com/Aftabmallick/End-to-End-Kidney-Disease-Classification-With-MLFLOW-and-DVC" target="_blank"
+									class="btn btn-primary py-2 px-3">View on GitHub</a>
+							</div>
+						</div>
+					</div>
+				</div>
+
+				<!-- Project 8: Brazilian E-Commerce Satisfaction MLOps -->
+				<div class="col-md-6 d-flex ftco-animate project-item" data-category="mlops">
+					<div class="blog-entry justify-content-between">
+						<a href="https://github.com/Aftabmallick/Brazilian_E-Commerce_Customer_satisfaction_MLOps" target="_blank" class="block-20 zoom-effect"
+							style="background-image: url('images/brazil.jpeg');">
+						</a>
+						<div class="text">
+							<h3 class="heading"><a href="https://github.com/Aftabmallick/Brazilian_E-Commerce_Customer_satisfaction_MLOps" target="_blank">Customer Satisfaction Prediction — Production MLOps with ZenML</a></h3>
+							<div class="mb-3">
+								<span class="tech-tag-badge">ZenML</span>
+								<span class="tech-tag-badge">MLflow</span>
+								<span class="tech-tag-badge">LightGBM</span>
+								<span class="tech-tag-badge">Scikit-Learn</span>
+								<span class="tech-tag-badge">Docker</span>
+							</div>
+							<ul>
+								<li>Production-ready MLOps pipeline for predicting customer satisfaction on 100k+ real-world Brazilian e-commerce orders.</li>
+								<li>Modular continuous training and evaluation pipelines built with ZenML and tracked with MLflow.</li>
+								<li>Automated feature engineering, data drift detection, and hyperparameter tuning for low-latency batch/real-time inference.</li>
+								<li>Seamless reproducible environment packaged with Docker for cross-platform model deployment.</li>
+							</ul>
+							<div class="mt-auto pt-3">
+								<a href="https://github.com/Aftabmallick/Brazilian_E-Commerce_Customer_satisfaction_MLOps" target="_blank"
+									class="btn btn-primary py-2 px-3">View on GitHub</a>
+							</div>
+						</div>
+					</div>
+				</div>
+
 			</div>
 		</div>
 	</section>
@@ -495,33 +818,32 @@
 				<div class="col-md d-flex justify-content-center counter-wrap ftco-animate">
 					<div class="block-18">
 						<div class="text">
-							<!--<strong class="number" data-number="20">0</strong>-->
-							<span>Artificial Intelligence</span>
+							<strong class="number" data-number="120000">0</strong>
+							<span>Enterprise Users Served</span>
 						</div>
 					</div>
 				</div>
 				<div class="col-md d-flex justify-content-center counter-wrap ftco-animate">
 					<div class="block-18">
 						<div class="text">
-							<!--<strong class="number" data-number="30">0</strong>-->
-							<span>Machine Learning</span>
+							<strong class="number" data-number="2000000">0</strong>
+							<span>Daily Events Orchestrated</span>
 						</div>
 					</div>
 				</div>
 				<div class="col-md d-flex justify-content-center counter-wrap ftco-animate">
 					<div class="block-18">
 						<div class="text">
-							<!--<strong class="number" data-number="1000">0</strong>-->
-							<span>Deep Learning</span>
+							<strong class="number" data-number="15">0</strong>
+							<span>AI Projects Delivered</span>
 						</div>
 					</div>
 				</div>
 				<div class="col-md d-flex justify-content-center counter-wrap ftco-animate">
 					<div class="block-18">
 						<div class="text">
-							<!--<strong class="number" data-number="500">0</strong>-->
-
-							<span>NLP</span>
+							<strong class="number" data-number="45">0</strong>
+							<span>% MTTR Reduction</span>
 						</div>
 					</div>
 				</div>
@@ -534,10 +856,10 @@
 				<div class="col-md-7 ftco-animate text-center">
 					<h2>More projects on<span> Github </span> </h2>
 					<div class="heading">
-						<h4> I love to solve ML problems &amp; uncover hidden data stories </h4>
+						<h4> Building autonomous agent swarms, sovereign RAG infrastructure &amp; enterprise AI platforms </h4>
 						<br>
 						<p><a href="https://github.com/Aftabmallick" target="_blank"
-								class="btn btn-primary py-3 px-5">GitHub</a></p>
+								class="btn btn-primary py-3 px-5">Explore GitHub</a></p>
 					</div>
 				</div>
 			</div>
@@ -618,6 +940,7 @@
 					<br>
 				</div>
 			</div>
+		</div>
 	</section>
 
 
@@ -661,6 +984,22 @@
 	<script src="js/scrollax.min.js"></script>
 
 	<script src="js/main.js"></script>
+	<script>
+		$(document).ready(function() {
+			$('.btn-filter').on('click', function(e) {
+				e.preventDefault();
+				$('.btn-filter').removeClass('active');
+				$(this).addClass('active');
+				var filter = $(this).attr('data-filter');
+				if (filter === 'all') {
+					$('.project-item').fadeIn(350);
+				} else {
+					$('.project-item').hide();
+					$('.project-item[data-category*="' + filter + '"]').fadeIn(350);
+				}
+			});
+		});
+	</script>
 </body>
 
 </html>
