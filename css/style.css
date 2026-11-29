@@ -9703,9 +9703,6 @@ textarea.form-control {
   100% {
     stroke-dasharray: 89, 200;
     stroke-dashoffset: -136px; } }
-.exp{
-  margin-left: 50%;
-} /*remove this after adding next experience*/
 #init_chatbot{
   margin-top: 2rem;
   background: #ffbd39;
