@@ -246,6 +246,374 @@
 			font-size: 13.5px;
 			font-weight: 500;
 		}
+
+		/* Modern Obsidian Theme & Frosted Navbar */
+		body {
+			background-color: #09090d !important;
+		}
+
+		.ftco_navbar.scrolled {
+			background: rgba(11, 11, 16, 0.86) !important;
+			backdrop-filter: blur(14px);
+			-webkit-backdrop-filter: blur(14px);
+			border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+		}
+
+		.hero {
+			position: relative;
+			background: radial-gradient(circle at 78% 32%, rgba(255, 189, 57, 0.08), transparent 46%),
+						radial-gradient(circle at 18% 72%, rgba(99, 102, 241, 0.08), transparent 46%);
+		}
+
+		.cmd-k-trigger {
+			display: inline-flex;
+			align-items: center;
+			gap: 8px;
+			background: rgba(255, 255, 255, 0.06);
+			border: 1px solid rgba(255, 255, 255, 0.14);
+			color: #e5e7eb;
+			border-radius: 20px;
+			padding: 5px 12px;
+			font-size: 12.5px;
+			font-weight: 500;
+			cursor: pointer;
+			transition: all 0.2s ease;
+			margin-left: 14px;
+		}
+
+		.cmd-k-trigger:hover {
+			border-color: #ffbd39;
+			color: #ffbd39;
+			background: rgba(255, 189, 57, 0.1);
+		}
+
+		.cmd-k-trigger kbd {
+			background: rgba(255, 255, 255, 0.1);
+			color: #ffbd39;
+			padding: 1px 6px;
+			border-radius: 4px;
+			font-size: 11px;
+			font-family: monospace;
+		}
+
+		.hero-badges {
+			display: flex;
+			flex-wrap: wrap;
+			gap: 8px;
+			margin: 14px 0 6px 0;
+		}
+
+		.cred-badge {
+			display: inline-flex;
+			align-items: center;
+			gap: 6px;
+			background: rgba(255, 255, 255, 0.05);
+			border: 1px solid rgba(255, 189, 57, 0.35);
+			color: #f3f4f6;
+			padding: 5px 12px;
+			border-radius: 20px;
+			font-size: 12px;
+			font-weight: 500;
+		}
+
+		.cred-badge .dot {
+			width: 7px;
+			height: 7px;
+			border-radius: 50%;
+			background: #ffbd39;
+			box-shadow: 0 0 8px #ffbd39;
+		}
+
+		/* Above-the-Fold Bento Impact Strip */
+		.bento-impact-strip {
+			padding: 2.5rem 0 0 0;
+		}
+
+		.bento-grid {
+			display: grid;
+			grid-template-columns: repeat(4, 1fr);
+			gap: 16px;
+		}
+
+		@media (max-width: 991.98px) {
+			.bento-grid {
+				grid-template-columns: repeat(2, 1fr);
+			}
+		}
+
+		@media (max-width: 575.98px) {
+			.bento-grid {
+				grid-template-columns: 1fr;
+			}
+		}
+
+		.bento-metric-card {
+			background: rgba(255, 255, 255, 0.03);
+			border: 1px solid rgba(255, 255, 255, 0.08);
+			border-radius: 12px;
+			padding: 20px 22px;
+			transition: border-color 0.25s ease, transform 0.25s ease;
+		}
+
+		.bento-metric-card:hover {
+			border-color: rgba(255, 189, 57, 0.4);
+			transform: translateY(-3px);
+		}
+
+		.bento-metric-val {
+			font-size: 28px;
+			font-weight: 700;
+			color: #ffbd39;
+			line-height: 1.15;
+		}
+
+		.bento-metric-label {
+			font-size: 13px;
+			font-weight: 600;
+			color: #ffffff;
+			margin-top: 6px;
+		}
+
+		.bento-metric-sub {
+			font-size: 12px;
+			color: #9ca3af;
+			margin-top: 3px;
+		}
+
+		/* Categorized Stack Matrix */
+		.stack-matrix {
+			margin-top: 1.5rem;
+		}
+
+		.stack-group {
+			margin-bottom: 14px;
+		}
+
+		.stack-group-title {
+			font-size: 11.5px;
+			text-transform: uppercase;
+			letter-spacing: 1px;
+			color: #9ca3af;
+			font-weight: 600;
+			margin-bottom: 6px;
+		}
+
+		.stack-pills {
+			display: flex;
+			flex-wrap: wrap;
+			gap: 6px;
+		}
+
+		.stack-pill {
+			background: rgba(255, 255, 255, 0.04);
+			border: 1px solid rgba(255, 255, 255, 0.1);
+			color: #e5e7eb;
+			padding: 4px 10px;
+			border-radius: 6px;
+			font-size: 12px;
+			font-weight: 500;
+			transition: border-color 0.2s ease, color 0.2s ease;
+		}
+
+		.stack-pill:hover {
+			border-color: #ffbd39;
+			color: #ffbd39;
+		}
+
+		/* Live GitHub Metadata Pills */
+		.gh-live-meta {
+			display: flex;
+			flex-wrap: wrap;
+			gap: 8px;
+			margin-bottom: 10px;
+			font-size: 11.5px;
+			color: #9ca3af;
+		}
+
+		.gh-pill {
+			display: inline-flex;
+			align-items: center;
+			gap: 4px;
+			background: rgba(255, 255, 255, 0.05);
+			border: 1px solid rgba(255, 255, 255, 0.1);
+			padding: 2px 8px;
+			border-radius: 12px;
+			color: #d1d5db;
+		}
+
+		.btn-arch {
+			background: rgba(255, 255, 255, 0.06);
+			color: #f3f4f6;
+			border: 1px solid rgba(255, 255, 255, 0.18);
+			transition: all 0.25s ease;
+		}
+
+		.btn-arch:hover {
+			border-color: #ffbd39;
+			color: #ffbd39;
+			background: rgba(255, 189, 57, 0.1);
+		}
+
+		/* Engineering Deep Dives */
+		.deep-dive-card {
+			background: rgba(255, 255, 255, 0.025);
+			border: 1px solid rgba(255, 255, 255, 0.08);
+			border-radius: 12px;
+			padding: 26px 24px;
+			height: 100%;
+			transition: border-color 0.25s ease, transform 0.25s ease;
+		}
+
+		.deep-dive-card:hover {
+			border-color: rgba(255, 189, 57, 0.4);
+			transform: translateY(-4px);
+		}
+
+		.deep-dive-num {
+			font-family: monospace;
+			font-size: 12px;
+			color: #ffbd39;
+			letter-spacing: 1px;
+			text-transform: uppercase;
+			margin-bottom: 10px;
+		}
+
+		.deep-dive-card h3 {
+			font-size: 18px;
+			font-weight: 600;
+			color: #ffffff;
+			margin-bottom: 12px;
+		}
+
+		.deep-dive-card p {
+			font-size: 14px;
+			color: #b5b8c2;
+			line-height: 1.65;
+		}
+
+		.deep-dive-tradeoff {
+			margin-top: 14px;
+			padding-top: 12px;
+			border-top: 1px dashed rgba(255, 255, 255, 0.1);
+			font-size: 12.5px;
+			color: #d1d5db;
+		}
+
+		/* Architecture & Cmd+K Modals */
+		.custom-modal-backdrop {
+			position: fixed;
+			inset: 0;
+			background: rgba(5, 5, 9, 0.82);
+			backdrop-filter: blur(8px);
+			-webkit-backdrop-filter: blur(8px);
+			z-index: 9999;
+			display: none;
+			align-items: center;
+			justify-content: center;
+			padding: 20px;
+		}
+
+		.custom-modal-backdrop.open {
+			display: flex;
+		}
+
+		.custom-modal-box {
+			background: #111118;
+			border: 1px solid rgba(255, 255, 255, 0.12);
+			border-radius: 14px;
+			max-width: 780px;
+			width: 100%;
+			max-height: 88vh;
+			overflow-y: auto;
+			box-shadow: 0 24px 60px rgba(0, 0, 0, 0.7);
+			padding: 26px;
+			position: relative;
+		}
+
+		.arch-diagram-box {
+			background: #09090e;
+			border: 1px solid rgba(255, 255, 255, 0.08);
+			border-radius: 10px;
+			padding: 18px;
+			margin: 16px 0;
+			overflow-x: auto;
+		}
+
+		.cmdk-input {
+			width: 100%;
+			background: rgba(255, 255, 255, 0.05);
+			border: 1px solid rgba(255, 255, 255, 0.15);
+			border-radius: 8px;
+			padding: 12px 16px;
+			color: #fff;
+			font-size: 15px;
+			outline: none;
+			margin-bottom: 14px;
+		}
+
+		.cmdk-input:focus {
+			border-color: #ffbd39;
+		}
+
+		.cmdk-section-label {
+			font-size: 11px;
+			text-transform: uppercase;
+			letter-spacing: 1px;
+			color: #9ca3af;
+			margin: 10px 0 6px 4px;
+		}
+
+		.cmdk-item {
+			display: flex;
+			align-items: center;
+			justify-content: space-between;
+			padding: 10px 14px;
+			border-radius: 8px;
+			color: #e5e7eb;
+			cursor: pointer;
+			transition: background 0.15s ease, color 0.15s ease;
+			font-size: 13.5px;
+		}
+
+		.cmdk-item:hover {
+			background: rgba(255, 189, 57, 0.12);
+			color: #ffbd39;
+		}
+
+		.cmdk-answer-box {
+			background: rgba(255, 189, 57, 0.07);
+			border-left: 3px solid #ffbd39;
+			padding: 14px 16px;
+			border-radius: 0 8px 8px 0;
+			margin-top: 14px;
+			color: #e5e7eb;
+			font-size: 13.5px;
+			line-height: 1.6;
+			display: none;
+		}
+
+		#copy-toast {
+			position: fixed;
+			bottom: 24px;
+			right: 24px;
+			background: #ffbd39;
+			color: #000;
+			font-weight: 600;
+			font-size: 13px;
+			padding: 10px 18px;
+			border-radius: 8px;
+			box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+			z-index: 10000;
+			opacity: 0;
+			transform: translateY(12px);
+			pointer-events: none;
+			transition: all 0.25s ease;
+		}
+
+		#copy-toast.show {
+			opacity: 1;
+			transform: translateY(0);
+		}
 	</style>
 
 
@@ -263,12 +631,19 @@
 			</button>
 
 			<div class="collapse navbar-collapse" id="ftco-nav">
-				<ul class="navbar-nav nav ml-auto">
+				<ul class="navbar-nav nav ml-auto align-items-lg-center">
 					<li class="nav-item"><a href="#home-section" class="nav-link"><span>Home</span></a></li>
 					<li class="nav-item"><a href="#about-section" class="nav-link"><span>About</span></a></li>
 					<li class="nav-item"><a href="#resume-section" class="nav-link"><span>Resume</span></a></li>
 					<li class="nav-item"><a href="#project-section" class="nav-link"><span>Projects</span></a></li>
+					<li class="nav-item"><a href="#deep-dives-section" class="nav-link"><span>Architecture</span></a></li>
 					<li class="nav-item"><a href="#contact-section" class="nav-link"><span>Contact</span></a></li>
+					<li class="nav-item mt-2 mt-lg-0">
+						<button type="button" class="cmd-k-trigger" id="open-cmdk" title="Open Quick Command &amp; Q&amp;A Palette">
+							<span>Ask / Jump</span>
+							<kbd>⌘K</kbd>
+						</button>
+					</li>
 				</ul>
 			</div>
 		</div>
@@ -281,7 +656,7 @@
 					<div class="row d-md-flex no-gutters slider-text align-items-end justify-content-end"
 						data-scrollax-parent="true">
 						<div class="one-third js-fullheight order-md-last img"
-							style="background-image:url(images/bg_1_enhanced.png);">
+							style="background-image:url(images/bg_1_enhanced.webp);">
 							<div class="overlay"></div>
 						</div>
 						<div class="one-forth d-flex  align-items-center ftco-animate"
@@ -330,14 +705,47 @@
 
 								<!-- <h2 class="d-flex" style="margin-bottom: 0">With over 5 years of experience</h2> -->
 								<!-- <br> -->
+								<div class="hero-badges">
+									<span class="cred-badge"><span class="dot"></span> Claude Certified Architect &ndash; Anthropic</span>
+									<span class="cred-badge"><span class="dot"></span> TCS Special Initiative &amp; AI Idea Igniter</span>
+								</div>
 								<p class="mt-4">
 									<a href="#project-section" class="btn btn-primary py-3 px-4 mr-2">View Projects</a>
 									<a href="resume/Aftab_Mallick_AI_Engineer.pdf" download="Aftab_Mallick_AI_Engineer.pdf"
-										class="btn btn-white btn-outline-white py-3 px-4">Download CV</a>
+										class="btn btn-white btn-outline-white py-3 px-4 mr-2">Download CV</a>
+									<button type="button" class="btn btn-white btn-outline-white py-3 px-3" id="hero-copy-email">Copy Email</button>
 								</p>
 							</div>
 						</div>
 					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- Above-the-Fold Production Impact Bento Strip -->
+	<section class="bento-impact-strip">
+		<div class="container">
+			<div class="bento-grid ftco-animate">
+				<div class="bento-metric-card">
+					<div class="bento-metric-val">&gt;95%</div>
+					<div class="bento-metric-label">Faster Solution Assembly</div>
+					<div class="bento-metric-sub">4 weeks down to 15 mins via TCS Harness Generator</div>
+				</div>
+				<div class="bento-metric-card">
+					<div class="bento-metric-val">87%</div>
+					<div class="bento-metric-label">LLM Token Cost Saved</div>
+					<div class="bento-metric-sub">Redis semantic caching + INT8 quantization in TitanRAG</div>
+				</div>
+				<div class="bento-metric-card">
+					<div class="bento-metric-val">14K+ RPM</div>
+					<div class="bento-metric-label">Agent Telemetry @ 42ms p95</div>
+					<div class="bento-metric-sub">Rust gRPC/HTTP proxy, Kafka &amp; ClickHouse in Horus</div>
+				</div>
+				<div class="bento-metric-card">
+					<div class="bento-metric-val">80%</div>
+					<div class="bento-metric-label">Production Debugging Cut</div>
+					<div class="bento-metric-sub">End-to-end Langfuse tracing across 10 microservices</div>
 				</div>
 			</div>
 		</div>
@@ -355,7 +763,7 @@
 								<div class="row">
 									<div class="col-sm-6 col-md-5">
 										<div class="about-img">
-											<img src="images/about-me_enhanced.png" class="img-fluid rounded b-shadow-a" alt="Aftab Mallick">
+											<img src="images/about-me_enhanced.webp" class="img-fluid rounded b-shadow-a" alt="Aftab Mallick" loading="lazy">
 										</div>
 									</div>
 									<!-- Details next to profile image -->
@@ -369,42 +777,51 @@
 									</div>
 								</div>
 
-								<div class="skill-mf">
-									<p class="title-s">Core Competencies</p>
-									<span>PYTHON &amp; ASYNC SYSTEMS</span> <span class="pull-right">96%</span>
-									<div class="progress">
-										<div class="progress-bar" role="progressbar" style="width: 96%"
-											aria-valuenow="96" aria-valuemin="0" aria-valuemax="100"></div>
+								<div class="stack-matrix">
+									<p class="title-s mb-3">Production Tech Matrix</p>
+									<div class="stack-group">
+										<div class="stack-group-title">Languages &amp; Backend</div>
+										<div class="stack-pills">
+											<span class="stack-pill">Python</span>
+											<span class="stack-pill">SQL</span>
+											<span class="stack-pill">FastAPI</span>
+											<span class="stack-pill">AsyncIO</span>
+											<span class="stack-pill">Microservices</span>
+											<span class="stack-pill">System Design</span>
+										</div>
 									</div>
-
-									<span>LANGGRAPH &amp; MULTI-AGENT ORCHESTRATION</span> <span class="pull-right">95%</span>
-									<div class="progress">
-										<div class="progress-bar" role="progressbar" style="width: 95%"
-											aria-valuenow="95" aria-valuemin="0" aria-valuemax="100"></div>
+									<div class="stack-group">
+										<div class="stack-group-title">AI &amp; Agentic Orchestration</div>
+										<div class="stack-pills">
+											<span class="stack-pill">LangGraph</span>
+											<span class="stack-pill">Multi-Agent Systems</span>
+											<span class="stack-pill">Model Context Protocol (MCP)</span>
+											<span class="stack-pill">LiteLLM</span>
+											<span class="stack-pill">Multimodal RAG</span>
+											<span class="stack-pill">Guardrails &amp; HITL</span>
+										</div>
 									</div>
-
-									<span>FASTAPI &amp; DISTRIBUTED ARCHITECTURE</span> <span class="pull-right">92%</span>
-									<div class="progress">
-										<div class="progress-bar" role="progressbar" style="width: 92%"
-											aria-valuenow="92" aria-valuemin="0" aria-valuemax="100"></div>
+									<div class="stack-group">
+										<div class="stack-group-title">Data, Vector &amp; Observability</div>
+										<div class="stack-pills">
+											<span class="stack-pill">PostgreSQL (RLS)</span>
+											<span class="stack-pill">Qdrant</span>
+											<span class="stack-pill">ClickHouse</span>
+											<span class="stack-pill">Redis Caching</span>
+											<span class="stack-pill">OpenTelemetry</span>
+											<span class="stack-pill">Langfuse</span>
+										</div>
 									</div>
-
-									<span>SOVEREIGN RAG &amp; VECTOR DBS (QDRANT / RLS)</span> <span class="pull-right">92%</span>
-									<div class="progress">
-										<div class="progress-bar" role="progressbar" style="width: 92%"
-											aria-valuenow="92" aria-valuemin="0" aria-valuemax="100"></div>
-									</div>
-
-									<span>LLMOPS &amp; DISTRIBUTED TRACING (LANGFUSE / HORUS)</span> <span class="pull-right">90%</span>
-									<div class="progress">
-										<div class="progress-bar" role="progressbar" style="width: 90%"
-											aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
-									</div>
-
-									<span>EVENT STREAMING &amp; CLOUD (KAFKA / AZURE BUS / DOCKER)</span> <span class="pull-right">88%</span>
-									<div class="progress">
-										<div class="progress-bar" role="progressbar" style="width: 88%"
-											aria-valuenow="88" aria-valuemin="0" aria-valuemax="100"></div>
+									<div class="stack-group">
+										<div class="stack-group-title">Messaging &amp; Cloud Infra</div>
+										<div class="stack-pills">
+											<span class="stack-pill">Apache Kafka</span>
+											<span class="stack-pill">Celery</span>
+											<span class="stack-pill">Azure Service Bus</span>
+											<span class="stack-pill">Outbox Pattern</span>
+											<span class="stack-pill">Docker &amp; K8s</span>
+											<span class="stack-pill">RBAC / CI-CD</span>
+										</div>
 									</div>
 								</div>
 							</div>
@@ -565,6 +982,11 @@
 							<span class="badge-featured">Featured Project</span>
 						</a>
 						<div class="text">
+							<div class="gh-live-meta" data-gh-repo="RoleSync">
+								<span class="gh-pill">★ <span class="gh-stars">0</span></span>
+								<span class="gh-pill">⚡ <span class="gh-lang">Python / TypeScript</span></span>
+								<span class="gh-pill">Dual-Engine ATS</span>
+							</div>
 							<h3 class="heading"><a href="https://github.com/Aftabmallick/RoleSync" target="_blank">RoleSync — Autonomous AI Job Application Copilot</a></h3>
 							<div class="mb-3">
 								<span class="tech-tag-badge">FastAPI</span>
@@ -580,9 +1002,10 @@
 								<li>Isomorphic DOM dispatch engine intercepting prototype setters with Bezier pointer movements to bypass React/Angular state shadowing.</li>
 								<li>Sub-250ms native Rust Typst compiler with iterative budgeting for strict single-page ATS-compliant vector PDF generation.</li>
 							</ul>
-							<div class="mt-auto pt-3">
+							<div class="mt-auto pt-3 d-flex flex-wrap" style="gap: 8px;">
 								<a href="https://github.com/Aftabmallick/RoleSync" target="_blank"
 									class="btn btn-primary py-2 px-3">View on GitHub</a>
+								<button type="button" class="btn btn-arch py-2 px-3 open-arch-modal" data-arch="rolesync">View Architecture</button>
 							</div>
 						</div>
 					</div>
@@ -596,6 +1019,11 @@
 							<span class="badge-featured">Open Source Engine</span>
 						</a>
 						<div class="text">
+							<div class="gh-live-meta" data-gh-repo="titanrag">
+								<span class="gh-pill">★ <span class="gh-stars">3</span></span>
+								<span class="gh-pill">⚡ <span class="gh-lang">Python / Next.js</span></span>
+								<span class="gh-pill">&lt;400ms P95</span>
+							</div>
 							<h3 class="heading"><a href="https://github.com/Aftabmallick/titanrag" target="_blank">TitanRAG Enterprise — Sovereign Multimodal RAG &amp; LLMOps</a></h3>
 							<div class="mb-3">
 								<span class="tech-tag-badge">Python</span>
@@ -612,9 +1040,10 @@
 								<li>Engineered a hybrid search pipeline (dense vectors, BM25 keyword search, and cross-encoder re-ranking) with INT8/binary quantization cutting vector memory usage by <strong>75%</strong> while keeping retrieval latency <strong>&lt;400 ms</strong>.</li>
 								<li>Designed a document ingestion &amp; caching pipeline using PostgreSQL transactional outbox, Celery workers, and Redis semantic caching—keeping data in sync with zero drift while cutting LLM token costs by up to <strong>87%</strong>.</li>
 							</ul>
-							<div class="mt-auto pt-3">
+							<div class="mt-auto pt-3 d-flex flex-wrap" style="gap: 8px;">
 								<a href="https://github.com/Aftabmallick/titanrag" target="_blank"
 									class="btn btn-primary py-2 px-3">View on GitHub</a>
+								<button type="button" class="btn btn-arch py-2 px-3 open-arch-modal" data-arch="titanrag">View Architecture</button>
 							</div>
 						</div>
 					</div>
@@ -627,6 +1056,11 @@
 							style="background-image: url('images/horus.png');">
 						</a>
 						<div class="text">
+							<div class="gh-live-meta" data-gh-repo="horus">
+								<span class="gh-pill">★ <span class="gh-stars">0</span></span>
+								<span class="gh-pill">⚡ <span class="gh-lang">Python / Rust</span></span>
+								<span class="gh-pill">14K+ RPM @ 42ms</span>
+							</div>
 							<h3 class="heading"><a href="https://github.com/Aftabmallick/horus" target="_blank">Horus — Distributed Tracing &amp; Observability for AI Agents</a></h3>
 							<div class="mb-3">
 								<span class="tech-tag-badge">Python SDK</span>
@@ -641,9 +1075,10 @@
 								<li>Engineered a high-throughput telemetry ingestion pipeline using a <strong>Rust gRPC/HTTP proxy</strong>, Apache Kafka, and ClickHouse handling <strong>1,000+ concurrent agents</strong> and <strong>14K+ RPM at 42 ms p95 latency</strong> with zero packet loss.</li>
 								<li>Added real-time token budget kill-switches to stop runaway agent loops and a deterministic <strong>time-travel replay engine</strong> to branch and test alternative prompts from any step.</li>
 							</ul>
-							<div class="mt-auto pt-3">
+							<div class="mt-auto pt-3 d-flex flex-wrap" style="gap: 8px;">
 								<a href="https://github.com/Aftabmallick/horus" target="_blank"
 									class="btn btn-primary py-2 px-3">View on GitHub</a>
+								<button type="button" class="btn btn-arch py-2 px-3 open-arch-modal" data-arch="horus">View Architecture</button>
 							</div>
 						</div>
 					</div>
@@ -798,6 +1233,54 @@
 		</div>
 	</section>
 
+	<!-- Engineering Deep Dives Section -->
+	<section class="ftco-section ftco-no-pt" id="deep-dives-section">
+		<div class="container">
+			<div class="row justify-content-center mb-5 pb-3">
+				<div class="col-md-8 heading-section text-center ftco-animate">
+					<h1 class="big big-2">Systems</h1>
+					<h2 class="mb-4">Engineering Deep Dives</h2>
+					<p>Architectural patterns and production tradeoffs behind my distributed AI platforms.</p>
+				</div>
+			</div>
+
+			<div class="row d-flex">
+				<div class="col-md-4 mb-4 ftco-animate">
+					<div class="deep-dive-card">
+						<div class="deep-dive-num">01 / TitanRAG</div>
+						<h3>Zero-Drift Multi-Tenant RAG</h3>
+						<p>Dual-writing directly to PostgreSQL and Qdrant introduces silent drift on partial failures. By pairing PostgreSQL Row-Level Security (RLS) with a Transactional Outbox and idempotent Celery workers, every document mutation stays ACID-consistent across SQL and HNSW vector indexes.</p>
+						<div class="deep-dive-tradeoff">
+							<strong>Result:</strong> Zero cross-tenant leakage, INT8 quantization (-75% RAM), &lt;400ms hybrid retrieval, and 87% token savings via Redis semantic cache.
+						</div>
+					</div>
+				</div>
+
+				<div class="col-md-4 mb-4 ftco-animate">
+					<div class="deep-dive-card">
+						<div class="deep-dive-num">02 / Horus</div>
+						<h3>14K+ RPM Telemetry at 42ms p95</h3>
+						<p>Python-native ingestion bottlenecks under concurrent agent swarms. Horus offloads telemetry ingress to a Rust gRPC/HTTP proxy buffering into Apache Kafka and ClickHouse OLAP tables, paired with a zero-code <code>sitecustomize</code> hook capturing 14+ LLM protocols.</p>
+						<div class="deep-dive-tradeoff">
+							<strong>Result:</strong> 1,000+ concurrent agents traced with zero packet loss, real-time token kill-switches, and step-level time-travel replay.
+						</div>
+					</div>
+				</div>
+
+				<div class="col-md-4 mb-4 ftco-animate">
+					<div class="deep-dive-card">
+						<div class="deep-dive-num">03 / RoleSync</div>
+						<h3>Zero-Hallucination Resume Synthesis</h3>
+						<p>Unconstrained LLM tailoring invents skills. RoleSync enforces a 4-layer verification pipeline: strict Pydantic contracts, canonical skill-graph matching, quantized ONNX NLI entailment scoring against the master profile, and sub-250ms Rust Typst compilation.</p>
+						<div class="deep-dive-tradeoff">
+							<strong>Result:</strong> 100% factually entailed outputs, single-page layout guarantee, and resilient DOM prototype dispatch across Workday &amp; Greenhouse.
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
 	<section class="ftco-section ftco-no-pt ftco-no-pb ftco-counter img" id="section-counter">
 		<div class="container">
 			<div class="row d-md-flex align-items-center">
@@ -836,7 +1319,7 @@
 			</div>
 		</div>
 
-		<div class="ftco-section ftco-hireme img margin-top" style="background-image: url(images/bg_1.jpg)">
+		<div class="ftco-section ftco-hireme img margin-top" style="background-image: url(images/bg_1.webp)">
 			<!-- <div class="container"> -->
 			<div class="row justify-content-center">
 				<div class="col-md-7 ftco-animate text-center">
@@ -891,6 +1374,7 @@
 						</div>
 						<h3 class="mb-4">Email Address</h3>
 						<p><a href="mailto:aftabmallick000@gmail.com">aftabmallick000@gmail.com</a></p>
+						<button type="button" class="btn btn-sm btn-arch mt-1 copy-email-btn">Copy Email</button>
 					</div>
 				</div>
 				<div class="col-md-6 col-lg-3 d-flex ftco-animate">
@@ -907,9 +1391,11 @@
 					<br>
 					<br>
 					<div class="row justify-content-center">
-						<div class="col-md-7 ftco-animate text-center">
-							<h2>Have a<span> Question? </span> <a href="https://forms.office.com/r/KRfRnQ4aBt"
-									target="_blank" class="btn btn-primary py-3 px-5">Click Here</a> </h2>
+						<div class="col-md-8 ftco-animate text-center">
+							<h2>Let's Build <span>Production AI</span></h2>
+							<p class="mb-4">Open to AI Systems, Agentic AI Platform, and Founding Engineer opportunities.</p>
+							<a href="mailto:aftabmallick000@gmail.com" class="btn btn-primary py-3 px-4 mr-2">Email Me Directly</a>
+							<a href="https://www.linkedin.com/in/aftab-mallick/" target="_blank" class="btn btn-white btn-outline-white py-3 px-4">Message on LinkedIn</a>
 						</div>
 					</div>
 					<br>
@@ -967,9 +1453,50 @@
 	<script src="js/jquery.animateNumber.min.js"></script>
 	<script src="js/scrollax.min.js"></script>
 
+	<!-- Architecture Diagram Modal -->
+	<div class="custom-modal-backdrop" id="arch-modal" aria-hidden="true">
+		<div class="custom-modal-box">
+			<div class="d-flex justify-content-between align-items-center mb-2">
+				<h4 class="mb-0 text-white" id="arch-modal-title">System Architecture</h4>
+				<button type="button" class="btn btn-sm btn-arch" id="close-arch-modal">&times; Close</button>
+			</div>
+			<p class="text-muted mb-2" id="arch-modal-subtitle" style="font-size: 13.5px;"></p>
+			<div class="arch-diagram-box" id="arch-diagram-container"></div>
+			<div id="arch-modal-notes" style="font-size: 13.5px; color: #d1d5db; line-height: 1.65;"></div>
+		</div>
+	</div>
+
+	<!-- Cmd+K Command Palette & Quick Q&A -->
+	<div class="custom-modal-backdrop" id="cmdk-modal" aria-hidden="true">
+		<div class="custom-modal-box" style="max-width: 620px;">
+			<div class="d-flex justify-content-between align-items-center mb-2">
+				<span style="font-size: 12px; color: #ffbd39; font-weight: 600; letter-spacing: 0.5px;">COMMAND PALETTE &amp; ARCHITECTURE Q&amp;A</span>
+				<button type="button" class="btn btn-sm btn-arch" id="close-cmdk">ESC</button>
+			</div>
+			<input type="text" class="cmdk-input" id="cmdk-search" placeholder="Type a section, project, or engineering question..." />
+			<div id="cmdk-list">
+				<div class="cmdk-section-label">Quick Navigation &amp; Actions</div>
+				<div class="cmdk-item" data-action="scroll" data-target="#project-section"><span>🚀 Jump to Featured AI Projects</span><span class="text-muted">Section</span></div>
+				<div class="cmdk-item" data-action="scroll" data-target="#deep-dives-section"><span>🧠 Jump to Engineering Deep Dives</span><span class="text-muted">Section</span></div>
+				<div class="cmdk-item" data-action="scroll" data-target="#resume-section"><span>📄 Jump to TCS Experience &amp; Certs</span><span class="text-muted">Section</span></div>
+				<div class="cmdk-item" data-action="copy-email"><span>✉️ Copy Email (aftabmallick000@gmail.com)</span><span class="text-muted">Action</span></div>
+				<div class="cmdk-item" data-action="download-cv"><span>⬇️ Download AI Engineer Resume (PDF)</span><span class="text-muted">Action</span></div>
+				<div class="cmdk-section-label">Ask About My Architecture</div>
+				<div class="cmdk-item" data-action="qa" data-qa="titanrag"><span>How does TitanRAG eliminate SQL/vector drift &amp; cut token costs by 87%?</span><span class="text-muted">Q&amp;A</span></div>
+				<div class="cmdk-item" data-action="qa" data-qa="horus"><span>How does Horus trace 14+ LLM frameworks zero-code at 14K+ RPM?</span><span class="text-muted">Q&amp;A</span></div>
+				<div class="cmdk-item" data-action="qa" data-qa="tcs"><span>How did the TCS Harness Generator cut setup from 4 weeks to 15 mins?</span><span class="text-muted">Q&amp;A</span></div>
+				<div class="cmdk-item" data-action="qa" data-qa="rolesync"><span>How does RoleSync guarantee zero hallucinations in tailored resumes?</span><span class="text-muted">Q&amp;A</span></div>
+			</div>
+			<div class="cmdk-answer-box" id="cmdk-answer"></div>
+		</div>
+	</div>
+
+	<div id="copy-toast">Email copied to clipboard!</div>
+
 	<script src="js/main.js"></script>
 	<script>
 		$(document).ready(function() {
+			// Category filter
 			$('.btn-filter').on('click', function(e) {
 				e.preventDefault();
 				$('.btn-filter').removeClass('active');
@@ -982,6 +1509,164 @@
 					$('.project-item[data-category*="' + filter + '"]').fadeIn(350);
 				}
 			});
+
+			// Copy Email with Toast
+			function copyEmailToClipboard() {
+				var email = 'aftabmallick000@gmail.com';
+				if (navigator.clipboard && navigator.clipboard.writeText) {
+					navigator.clipboard.writeText(email);
+				} else {
+					var tmp = $('<input>').val(email).appendTo('body').select();
+					document.execCommand('copy');
+					tmp.remove();
+				}
+				var toast = $('#copy-toast');
+				toast.addClass('show');
+				setTimeout(function() { toast.removeClass('show'); }, 2400);
+			}
+			$('#hero-copy-email, .copy-email-btn').on('click', copyEmailToClipboard);
+
+			// Architecture Diagrams Data
+			var archData = {
+				titanrag: {
+					title: 'TitanRAG Enterprise — Multi-Tenant Architecture',
+					subtitle: 'Zero-drift Transactional Outbox + PostgreSQL RLS + Hybrid Qdrant Retrieval',
+					svg: '<svg viewBox="0 0 720 210" width="100%" xmlns="http://www.w3.org/2000/svg" style="font-family:monospace;font-size:11px;">' +
+						'<defs><marker id="arr1" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L0,6 L7,3 z" fill="#ffbd39"/></marker></defs>' +
+						'<rect x="12" y="75" width="120" height="54" rx="8" fill="#181824" stroke="#ffbd39"/><text x="72" y="99" fill="#fff" text-anchor="middle">SDK / MCP / UI</text><text x="72" y="116" fill="#9ca3af" text-anchor="middle">Tenant JWT</text>' +
+						'<line x1="132" y1="102" x2="176" y2="102" stroke="#ffbd39" stroke-width="1.5" marker-end="url(#arr1)"/>' +
+						'<rect x="180" y="75" width="135" height="54" rx="8" fill="#181824" stroke="#38bdf8"/><text x="247" y="99" fill="#fff" text-anchor="middle">FastAPI Gateway</text><text x="247" y="116" fill="#38bdf8" text-anchor="middle">Redis Semantic Cache</text>' +
+						'<line x1="315" y1="90" x2="365" y2="52" stroke="#ffbd39" stroke-width="1.5" marker-end="url(#arr1)"/>' +
+						'<line x1="315" y1="114" x2="365" y2="152" stroke="#ffbd39" stroke-width="1.5" marker-end="url(#arr1)"/>' +
+						'<rect x="370" y="20" width="150" height="56" rx="8" fill="#181824" stroke="#10b981"/><text x="445" y="44" fill="#fff" text-anchor="middle">PostgreSQL (RLS)</text><text x="445" y="61" fill="#10b981" text-anchor="middle">Transactional Outbox</text>' +
+						'<rect x="370" y="128" width="150" height="56" rx="8" fill="#181824" stroke="#a855f7"/><text x="445" y="152" fill="#fff" text-anchor="middle">Qdrant Hybrid</text><text x="445" y="169" fill="#a855f7" text-anchor="middle">INT8 + BM25 + Rerank</text>' +
+						'<line x1="520" y1="48" x2="570" y2="85" stroke="#ffbd39" stroke-width="1.5" marker-end="url(#arr1)"/>' +
+						'<rect x="572" y="70" width="135" height="62" rx="8" fill="#181824" stroke="#f59e0b"/><text x="639" y="94" fill="#fff" text-anchor="middle">Celery + LiteLLM</text><text x="639" y="112" fill="#f59e0b" text-anchor="middle">Langfuse + Phoenix</text>' +
+						'</svg>',
+					notes: '<ul><li><strong>Strict Tenant Isolation:</strong> Connection pool binds tenant context into PostgreSQL Row-Level Security (RLS) so cross-tenant reads are impossible at the DB engine layer.</li><li><strong>Zero SQL/Vector Drift:</strong> Document writes append outbox events inside the same SQL transaction; Celery workers asynchronously embed &amp; project into Qdrant with idempotent retries.</li><li><strong>Latency &amp; FinOps:</strong> Redis semantic caching intercepts repeat queries (cutting LLM costs up to 87%), while INT8 quantization keeps hybrid search under 400ms with 75% less RAM.</li></ul>'
+				},
+				horus: {
+					title: 'Horus — Distributed Agent Telemetry Architecture',
+					subtitle: 'Zero-Code sitecustomize Hook + Rust gRPC Proxy + Kafka & ClickHouse OLAP',
+					svg: '<svg viewBox="0 0 720 200" width="100%" xmlns="http://www.w3.org/2000/svg" style="font-family:monospace;font-size:11px;">' +
+						'<defs><marker id="arr2" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L0,6 L7,3 z" fill="#ffbd39"/></marker></defs>' +
+						'<rect x="12" y="70" width="135" height="58" rx="8" fill="#181824" stroke="#ffbd39"/><text x="79" y="95" fill="#fff" text-anchor="middle">sitecustomize Hook</text><text x="79" y="113" fill="#ffbd39" text-anchor="middle">14+ LLM Frameworks</text>' +
+						'<line x1="147" y1="99" x2="192" y2="99" stroke="#ffbd39" stroke-width="1.5" marker-end="url(#arr2)"/>' +
+						'<rect x="196" y="70" width="135" height="58" rx="8" fill="#181824" stroke="#f97316"/><text x="263" y="95" fill="#fff" text-anchor="middle">Rust gRPC Proxy</text><text x="263" y="113" fill="#f97316" text-anchor="middle">14K+ RPM @ 42ms p95</text>' +
+						'<line x1="331" y1="99" x2="376" y2="99" stroke="#ffbd39" stroke-width="1.5" marker-end="url(#arr2)"/>' +
+						'<rect x="380" y="70" width="125" height="58" rx="8" fill="#181824" stroke="#38bdf8"/><text x="442" y="95" fill="#fff" text-anchor="middle">Apache Kafka</text><text x="442" y="113" fill="#38bdf8" text-anchor="middle">Zero Packet Loss</text>' +
+						'<line x1="505" y1="86" x2="552" y2="52" stroke="#ffbd39" stroke-width="1.5" marker-end="url(#arr2)"/>' +
+						'<line x1="505" y1="112" x2="552" y2="148" stroke="#ffbd39" stroke-width="1.5" marker-end="url(#arr2)"/>' +
+						'<rect x="556" y="20" width="150" height="54" rx="8" fill="#181824" stroke="#10b981"/><text x="631" y="44" fill="#fff" text-anchor="middle">ClickHouse OLAP</text><text x="631" y="61" fill="#10b981" text-anchor="middle">Span &amp; Cost Analytics</text>' +
+						'<rect x="556" y="124" width="150" height="54" rx="8" fill="#181824" stroke="#a855f7"/><text x="631" y="148" fill="#fff" text-anchor="middle">Kill-Switch + Replay</text><text x="631" y="165" fill="#a855f7" text-anchor="middle">Redis State Branching</text>' +
+						'</svg>',
+					notes: '<ul><li><strong>Zero-Code Auto-Instrumentation:</strong> Python <code>sitecustomize</code> monkey-patches OpenAI, Anthropic, LangGraph, HTTP, and MCP calls with zero app code edits.</li><li><strong>High-Throughput Ingestion:</strong> Rust gRPC/HTTP proxy decouples agent execution from telemetry storage via Kafka into ClickHouse, sustaining 1,000+ concurrent agents at 42ms p95.</li><li><strong>Deterministic Time-Travel Replay:</strong> Captures tool &amp; prompt state snapshots so engineers can branch from any step and test alternative prompts without re-running prior steps.</li></ul>'
+				},
+				rolesync: {
+					title: 'RoleSync — Dual-Engine & Zero-Hallucination Pipeline',
+					subtitle: 'Chrome MV3 Sidepanel + ONNX NLI Guardrail + Sub-250ms Rust Typst Compiler',
+					svg: '<svg viewBox="0 0 720 200" width="100%" xmlns="http://www.w3.org/2000/svg" style="font-family:monospace;font-size:11px;">' +
+						'<defs><marker id="arr3" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L0,6 L7,3 z" fill="#ffbd39"/></marker></defs>' +
+						'<rect x="12" y="70" width="135" height="58" rx="8" fill="#181824" stroke="#38bdf8"/><text x="79" y="95" fill="#fff" text-anchor="middle">Chrome MV3 UI</text><text x="79" y="113" fill="#38bdf8" text-anchor="middle">DOM &amp; JD Extractor</text>' +
+						'<line x1="147" y1="99" x2="192" y2="99" stroke="#ffbd39" stroke-width="1.5" marker-end="url(#arr3)"/>' +
+						'<rect x="196" y="70" width="135" height="58" rx="8" fill="#181824" stroke="#a855f7"/><text x="263" y="95" fill="#fff" text-anchor="middle">FastAPI + LLM</text><text x="263" y="113" fill="#a855f7" text-anchor="middle">PostgreSQL RLS</text>' +
+						'<line x1="331" y1="99" x2="376" y2="99" stroke="#ffbd39" stroke-width="1.5" marker-end="url(#arr3)"/>' +
+						'<rect x="380" y="70" width="145" height="58" rx="8" fill="#181824" stroke="#10b981"/><text x="452" y="95" fill="#fff" text-anchor="middle">4-Layer Guardrail</text><text x="452" y="113" fill="#10b981" text-anchor="middle">Quantized ONNX NLI</text>' +
+						'<line x1="525" y1="99" x2="570" y2="99" stroke="#ffbd39" stroke-width="1.5" marker-end="url(#arr3)"/>' +
+						'<rect x="574" y="70" width="135" height="58" rx="8" fill="#181824" stroke="#ffbd39"/><text x="641" y="95" fill="#fff" text-anchor="middle">Rust Typst PDF</text><text x="641" y="113" fill="#ffbd39" text-anchor="middle">&lt;250ms 1-Page Fit</text>' +
+						'</svg>',
+					notes: '<ul><li><strong>Mathematical Anti-Hallucination:</strong> Every generated bullet passes structural schemas, canonical skill graph checks, metric bounds, and quantized ONNX NLI entailment against the candidate Master Profile.</li><li><strong>Deterministic Single-Page ATS PDF:</strong> Native Rust Typst binary compiles vector PDFs in &lt;250ms with iterative layout budgeting.</li><li><strong>Isomorphic DOM Automation:</strong> Bypasses React/Angular synthetic event shadowing on Workday, Greenhouse, and Lever using native prototype value setters and Bezier pointer emulation.</li></ul>'
+				}
+			};
+
+			$('.open-arch-modal').on('click', function() {
+				var key = $(this).data('arch');
+				var item = archData[key];
+				if (!item) return;
+				$('#arch-modal-title').text(item.title);
+				$('#arch-modal-subtitle').text(item.subtitle);
+				$('#arch-diagram-container').html(item.svg);
+				$('#arch-modal-notes').html(item.notes);
+				$('#arch-modal').addClass('open');
+			});
+
+			$('#close-arch-modal, #arch-modal').on('click', function(e) {
+				if (e.target === this) {
+					$('#arch-modal').removeClass('open');
+				}
+			});
+
+			// Cmd+K Palette & Instant Q&A
+			var qaResponses = {
+				titanrag: '<strong>TitanRAG Zero-Drift &amp; 87% Token Savings:</strong> Document updates write to PostgreSQL and an Outbox table in one ACID transaction; Celery workers sync embeddings to Qdrant HNSW with INT8 quantization (-75% RAM, &lt;400ms hybrid retrieval). A Redis semantic cache serves recurring semantic queries before hitting LiteLLM, saving up to 87% on LLM tokens.',
+				horus: '<strong>Horus Zero-Code Tracing @ 14K+ RPM:</strong> A Python <code>sitecustomize</code> hook auto-instruments 14+ LLM frameworks and MCP tools without app code edits. Spans stream to a Rust gRPC/HTTP proxy, buffering into Apache Kafka and ClickHouse OLAP for 42ms p95 ingestion, token kill-switches, and step-level time-travel replay.',
+				tcs: '<strong>TCS Harness Generator (&gt;95% Faster Setup):</strong> Parses enterprise business use-case documents into validated multi-agent configurations wired with Model Proxy, MCP Proxy (RBAC + guardrails), and Langfuse tracing—compressing discovery and solution assembly from 4 weeks down to 15 minutes.',
+				rolesync: '<strong>RoleSync Zero-Hallucination Guarantee:</strong> Combines strict Pydantic schemas, canonical skill graph normalization, unit-normalized metric bounds, and quantized ONNX NLI entailment scoring against the user Master Profile before compiling an ATS-native single-page PDF via Rust Typst (&lt;250ms).'
+			};
+
+			function openCmdK() {
+				$('#cmdk-modal').addClass('open');
+				$('#cmdk-search').val('').trigger('input').focus();
+				$('#cmdk-answer').hide();
+			}
+
+			$('#open-cmdk').on('click', openCmdK);
+			$('#close-cmdk, #cmdk-modal').on('click', function(e) {
+				if (e.target === this) { $('#cmdk-modal').removeClass('open'); }
+			});
+
+			$(document).on('keydown', function(e) {
+				if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
+					e.preventDefault();
+					if ($('#cmdk-modal').hasClass('open')) { $('#cmdk-modal').removeClass('open'); }
+					else { openCmdK(); }
+				} else if (e.key === 'Escape') {
+					$('#cmdk-modal, #arch-modal').removeClass('open');
+				}
+			});
+
+			$('#cmdk-search').on('input', function() {
+				var q = $(this).val().toLowerCase();
+				$('.cmdk-item').each(function() {
+					$(this).toggle($(this).text().toLowerCase().indexOf(q) !== -1);
+				});
+			});
+
+			$('.cmdk-item').on('click', function() {
+				var act = $(this).data('action');
+				if (act === 'scroll') {
+					var target = $(this).data('target');
+					$('#cmdk-modal').removeClass('open');
+					$('html, body').animate({ scrollTop: $(target).offset().top - 70 }, 500);
+				} else if (act === 'copy-email') {
+					copyEmailToClipboard();
+					$('#cmdk-modal').removeClass('open');
+				} else if (act === 'download-cv') {
+					window.open('resume/Aftab_Mallick_AI_Engineer.pdf', '_blank');
+					$('#cmdk-modal').removeClass('open');
+				} else if (act === 'qa') {
+					var key = $(this).data('qa');
+					$('#cmdk-answer').html(qaResponses[key]).slideDown(200);
+				}
+			});
+
+			// Live GitHub Repo Badges (Graceful Non-Blocking Fetch)
+			fetch('https://api.github.com/users/Aftabmallick/repos?per_page=100')
+				.then(function(r) { return r.ok ? r.json() : []; })
+				.then(function(repos) {
+					if (!Array.isArray(repos)) return;
+					var byName = {};
+					repos.forEach(function(repo) { byName[repo.name] = repo; });
+					$('.gh-live-meta').each(function() {
+						var name = $(this).data('gh-repo');
+						var repo = byName[name];
+						if (repo) {
+							$(this).find('.gh-stars').text(repo.stargazers_count);
+							if (repo.language) { $(this).find('.gh-lang').text(repo.language); }
+						}
+					});
+				})
+				.catch(function() { /* keep static fallback */ });
 		});
 	</script>
 </body>
